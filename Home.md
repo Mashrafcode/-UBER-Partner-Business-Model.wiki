@@ -1,0 +1,1 @@
+![AIRBNB](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FAirbnb&psig=AOvVaw3wXweAv4eU_dobtq3CGL1G&ust=1674906933022000&source=images&cd=vfe&ved=0CA0QjRxqFwoTCKikt9rY5_wCFQAAAAAdAAAAABAD)Welcome to the -UBER-Partner-Business-Model wiki!
